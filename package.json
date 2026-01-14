@@ -1,6 +1,6 @@
 {
     "name": "eslint-plugin-ore-ui",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "An ESLint plugin to be used on Minecraft Bedrock Edition Ore UI scripts.",
     "keywords": [
         "Ore UI",
@@ -26,14 +26,14 @@
         "eslint",
         "plugin"
     ],
-    "homepage": "https://github.com/8Crafter-Studios/Ore-UI-Utils.eslint-plugin-ore-ui#readme",
+    "homepage": "https://github.com/8Crafter-Studios/eslint-plugin-ore-ui#readme",
     "bugs": {
         "email": "8crafteryt@gmail.com",
-        "url": "https://github.com/8Crafter-Studios/Ore-UI-Utils.eslint-plugin-ore-ui/issues"
+        "url": "https://github.com/8Crafter-Studios/eslint-plugin-ore-ui/issues"
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/8Crafter-Studios/Ore-UI-Utils.eslint-plugin-ore-ui.git"
+        "url": "git+https://github.com/8Crafter-Studios/eslint-plugin-ore-ui.git"
     },
     "license": "MIT",
     "author": {
