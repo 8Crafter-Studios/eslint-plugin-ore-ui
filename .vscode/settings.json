@@ -1,0 +1,5 @@
+{
+    "eslint.useFlatConfig": true,
+    "render-special-chars.except": ["§", "0009", "000A", "000D", "0020-007E", "3105-3129", "4E00-9FFF", "：；，、。？！〜（）〈〉《》【】「」『』"]
+    // TODO: Add a config for the "Highlight" extension.
+}

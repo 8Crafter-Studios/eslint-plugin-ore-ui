@@ -1,0 +1,109 @@
+{
+    "name": "eslint-plugin-ore-ui",
+    "version": "1.0.0",
+    "description": "An ESLint plugin to be used on Minecraft Bedrock Edition Ore UI scripts.",
+    "keywords": [
+        "Ore UI",
+        "ore ui",
+        "OreUI",
+        "oreui",
+        "Minecraft",
+        "minecraft",
+        "MCBE",
+        "mcbe",
+        "MC",
+        "Coherent",
+        "coherent",
+        "Coherent Gameface",
+        "coherent gameface",
+        "Gameface",
+        "gameface",
+        "CoHTML",
+        "Cohtml",
+        "coHTML",
+        "cohtml",
+        "ESLint",
+        "eslint",
+        "plugin"
+    ],
+    "homepage": "https://github.com/8Crafter-Studios/Ore-UI-Utils.eslint-plugin-ore-ui#readme",
+    "bugs": {
+        "email": "8crafteryt@gmail.com",
+        "url": "https://github.com/8Crafter-Studios/Ore-UI-Utils.eslint-plugin-ore-ui/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/8Crafter-Studios/Ore-UI-Utils.eslint-plugin-ore-ui.git"
+    },
+    "license": "MIT",
+    "author": {
+        "email": "8crafteryt@gmail.com",
+        "name": "8Crafter",
+        "url": "https://www.8crafter.com"
+    },
+    "directories": {
+        "lib": "dist",
+        "src": "src"
+    },
+    "type": "commonjs",
+    "main": "./index.cjs",
+    "types": "./index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.cts",
+            "default": "./dist/index.cjs"
+        },
+        "./packge.json": "./package.json",
+        "./*": {
+            "types": "./dist/*.d.cts",
+            "default": "./dist/*.cjs"
+        },
+        "./*.cjs": {
+            "types": "./dist/*.d.cts",
+            "default": "./dist/*.cjs"
+        },
+        "./*.d.cts": "./dist/*.d.cts"
+    },
+    "peerDependencies": {
+        "@eslint/core": "*",
+        "@typescript-eslint/type-utils": "*",
+        "@typescript-eslint/utils": "*",
+        "eslint": "*",
+        "eslint-plugin-no-import-attributes": "*",
+        "ts-api-utils": "*",
+        "typescript": "*"
+    },
+    "devDependencies": {
+        "@eslint/core": "^0.17.0",
+        "@eslint/js": "^9.39.2",
+        "@types/node": "18.19.52",
+        "eslint": "^9.39.2",
+        "eslint-plugin-eslint-plugin": "^7.3.0",
+        "eslint-plugin-import": "^2.32.0",
+        "globals": "^17.0.0",
+        "jiti": "^2.6.1",
+        "prettier": "^3.7.4",
+        "prettier-plugin-markdown-list-tabwidth": "^1.2.0",
+        "typescript-eslint": "^8.52.0"
+    },
+    "engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+    },
+    "devEngines": {
+        "packageManager": {
+            "name": "npm",
+            "version": "*",
+            "onFail": "warn"
+        },
+        "runtime": {
+            "name": "node",
+            "version": "^18.18.0 || ^20.9.0 || >=21.1.0",
+            "onFail": "warn"
+        }
+    },
+    "scripts": {
+        "addGitTagToCommit": "node -e \"import { exec } from 'node:child_process'; import { stderr } from 'node:process'; for (const command of ['git tag v' + process.env.npm_package_version, 'git push --tags']) await new Promise((resolve, reject) => ((childProcess) => (childProcess.stdout.pipe(process.stdout), childProcess.stderr.pipe(stderr)))((console.log('> ' + command), exec(command, (error) => (error ? reject(error) : resolve())))));\"",
+        "addGitTagToCommit:bash": "git tag v$npm_package_version && git push --tags",
+        "addGitTagToCommit:cmd": "git tag v%npm_package_version% && git push --tags"
+    }
+}
